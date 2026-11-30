@@ -7,6 +7,7 @@ ComicViewの公開リリースノート（本文のみ）
 
 GitHubアカウントなしで読めます。公開前の準備中の内容も含みます。
 
+- [v2.4.3](release_notes/v2.4.3.md)
 - [v2.4.2](release_notes/v2.4.2.md)
 - [v2.4.1](release_notes/v2.4.1.md)
 - [v2.4.0](release_notes/v2.4.0.md)
